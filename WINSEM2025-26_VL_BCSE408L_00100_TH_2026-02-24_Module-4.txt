@@ -1,0 +1,1263 @@
+Module 4
+Private Cloud
+
+Introduction to Private Cloud
+Private cloud (also known as an internal cloud or corporate cloud) is a
+cloud computing environment in which all hardware and software
+resources are dedicated exclusively to, and accessible only by, a single
+customer.
+It provides elasticity, scalability and ease of service delivery—with
+the access control, security and resource customization of on-premises
+infrastructure.
+
+Why Private Cloud?
+ It is an easier way to meet their regulatory compliance requirements
+ Suitable for workloads deal with confidential documents, intellectual
+
+property, personally identifiable information (PII), medical records,
+financial data or other sensitive data
+ With private, an organization gives itself the flexibility to easily move
+workloads to public cloud or run them within a hybrid cloud
+
+How does a private cloud work?
+ Private cloud is a single-tenant environment, meaning all resources are
+accessible to only one customer—this is referred to as isolated access.
+
+ Private clouds are typically hosted on-premises in the customer's data center.
+It can also be hosted on an independent cloud provider’s infrastructure or
+built on rented infrastructure housed in an offsite data center.
+ Management models also vary—the customer can manage everything itself
+or outsource partial or full management to a service provider.
+
+How does a private cloud work?
+ It enable the customer to provision and configure virtual servers and
+computing resources on demand in order to quickly and easily scale in
+
+response to spikes in usage and traffic, to implement redundancy for high
+availability and to optimize utilization of resources overall.
+
+How does a private cloud work?
+
+How does a private cloud work?
+The technologies used are,
+ Virtualization - Virtualization is the technology that abstracts IT resources from
+their underlying physical hardware. Users can create virtual machines or software
+units and interact with them in the same way as physical machines.
+
+ Management software - Administrators require management software to control
+and manage their IT infrastructure centrally as software units. They use this
+software to implement consistent configurations across servers and application
+environments, ensure security compliance, and optimize resource allocation.
+
+How does a private cloud work?
+The technologies used are,
+ Automation technologies - Automation speeds tasks that would otherwise need to
+be performed manually and repeatedly. Automation reduces the need for human
+intervention, making self-service resource delivery possible
+
+In addition, private cloud users can adopt cloud native application architectures and
+practices—such as DevOps, containers and microservices—that can bring even
+greater efficiency and flexibility
+
+Types of private cloud
+1. On premises private cloud
+
+ An on-premises private cloud is one that you can deploy on your own
+resources in an internal data center.
+ Purchase the resources, maintain and upgrade them, and ensure security.
+ On-premises private cloud management is expensive and requires heavy
+
+initial investment and ongoing expenses.
+
+Types of private cloud
+2. Managed private cloud
+
+ A managed private cloud is a single-tenant environment fully managed by
+a third party.
+ For example, the IT infrastructure for your organization could be purchased
+and maintained by a third-party organization in its data center. The third
+
+party provides maintenance, upgrades, support, and remote management
+of your private cloud resources.
+
+ They are expensive and more convenient than on-premises solutions.
+
+Types of private cloud
+3. Virtual private cloud
+
+ A virtual private cloud is a private cloud that you can deploy within a public
+
+cloud infrastructure.
+ It is a secure, isolated environment where private cloud users can run code,
+host websites, store data, and perform other tasks that require a traditional
+data center.
+ Virtual private clouds efficiently give you the convenience and scalability of
+
+public cloud computing resources along with additional control and
+security.
+
+Types of private cloud
+4. Hosted private cloud (also referred to as private cloud hosting):
+ A hosted private cloud is run off-premises on a CSP’s servers.
+
+ A hosted cloud offers a pre-configured environment within a specific
+provider’s setup.
+ It differs from a VPC in that it is an environment with dedicated servers used by a
+single organization.
+ In a hosted private cloud, the cloud provider owns and manages resources like
+
+cloud storage maintenance, upgrades and security management tools.
+
+Private cloud Benefits
+1. Full control over hardware and software choices
+Private cloud customers are free to purchase the hardware and software they
+prefer, versus the hardware and software the cloud provider offers.
+
+2. Freedom to customize hardware and software in any way.
+Private cloud customers can customize servers in any way they want and can
+customize software as needed with add-ons or through custom development.
+3. Greater visibility into security and access control, because all workloads
+run behind the customers’ own firewall
+4. Fully enforced compliance with regulatory standards.
+
+Private cloud Benefits
+5. Predictable, stable costs
+6. Improved performance
+When resources are in high demand, problems like outages, downtime or
+bottlenecks can occur. A private cloud can optimize performance by isolating
+workloads on dedicated servers.
+7. Modernizing legacy applications
+Private cloud supports application modernization, the transformation of
+monolithic legacy applications into cloud applications built on microservices
+architecture, which supports DevOps methodologies.
+
+Private cloud Challenges
+1. High initial costs and setup
+- high startup costs to build, operate, and manage the hardware infrastructure
+2. Complex, ongoing maintenance
+A private cloud can be difficult for organizations to maintain on its own due to
+tasks like performance monitoring, software patching and planning updates.
+3. Lower scalability
+4. Limited mobile access
+5. Misconfiguration of Cloud Infrastructure – 33% of breaches
+6. Unauthorized Access in Private Cloud Services – because of stolen
+credentials or weak passwords .
+7. Abuse of Private Cloud APIs
+8. Cyberattacks in Private Storage
+
+Private cloud – An Example usecase
+Industry: Healthcare
+
+Challenge: Privacy and DISHA (Digital Information Security in Healthcare Act)
+Compliance. The HIPAA Privacy Rule, which protects patients’ medical records and other
+health information, requires healthcare organizations to provide safety, exclusiveness and
+robust network connectivity to move large files as well as a private connection in order to
+remain HIPAA compliant.
+Solution: Those in healthcare have a vast amount of sensitive data to manage and are many
+times skeptical about that data being stored in a shared cloud system. Private cloud solves this
+problem, while also providing the advantages of a cloud environment such as:
+1. Scalability
+2. Customization
+3. Simplified management
+4. Backup and data recovery mechanisms
+
+Private Cloud Services
+
+Private Cloud Services
+ IaaS
+ PaaS
+
+ SaaS
+ Storage as a service (Backup and recovery, Disaster Recovery as a Service
+– DRaaS, High availability storage)
+ Security as a service
+ Virtual Desktop Infrastructure (VDI) service
+
+ Serverless computing
+
+Storage as a Service
+ Private cloud storage is a service model for provisioning storage to users in
+an organization.
+ It can also offer storage on-demand, with the same private cloud
+capabilities: on-demand access, resource pooling, elasticity and metering.
+ On-premises applications that require high-latency or high-throughput
+
+access to data or organizations that needs to satisfy compliance or security
+requirements can utilize this service.
+
+ Example: VMware vSAN, GlusterFS, Microsoft Storage Spaces Direct
+
+Storage as a Service
+ Software-defined storage (SDS) is a storage framework that isolates
+hardware from storage software. It let users upgrade the software
+separately from the hardware.
+ Cloud backup storage helps enterprises keep valuable information and data
+sets safe and organized across their entire organizations.
+
+ Cloud backup is when a company’s applications and data are copied to and
+stored on a backup server.
+
+ To protect data from natural disaster, hacking, Ransomware attacks, etc.
+
+Storage as a Service
+ High availability Storage
+
+ High-availability infrastructure is configured to deliver quality performance
+and handle different loads and failures with minimal or zero downtime.
+
+Storage as a Service
+Drawback
+ Private cloud storage is inherently limited to the storage equipment
+maintained internally by the organization.
+ Storage operated using traditional equipment like hard disks, SAN or NAS,
+which may limit the organization’s ability to perform resources pooling and
+
+multi-tenancy
+
+Security as a Service (SECaaS)
+ Security-as-a-Service (SECaaS) is a cloud-based method of outsourcing your
+cybersecurity. Outsourced security can cover data protection, VoIP security,
+database security, and general network security.
+
+ In addition, a service provider delivers security solutions such as email
+
+security, identity and access management (IAM), endpoint security,
+incident response, and others through a subscription-based model rather
+than hardware.
+ Cloud security architects can implement logic and schema to automate
+certain security related functions
+
+Examples of Security as a Service
+ Secure web gateway: Improves web security by preventing unsecured internet
+traffic from entering an organization’s internal network.
+ Firewall as a service: Protects traffic by delivering advanced Layer 7/nextgeneration firewall (NGFW) capabilities via a managed service.
+
+ Data loss prevention (DLP): Monitors and inspects data on a corporate network
+to prevent exfiltration of critical data as a result of cyberattacks.
+ Sandboxing: Provides an additional layer of security against zero day threats and
+
+advanced persistent threats (APTs) through an integrated file behavioral analysis.
+
+Benefits of Security as a Service
+ Cost savings
+
+ Access to security experts
+ Latest security tools and updates
+ Faster provisioning
+
+ Simpler in-house management
+
+Serverless computing
+ Serverless computing is an application development and execution model that
+enables developers to build and run application code without provisioning or
+managing servers or back-end infrastructure.
+ Developers can focus on writing the best front-end application code and business
+logic with serverless computing
+ The cloud provider handles provisioning and management of the cloud
+infrastructure required to run the code and scaling the infrastructure up and
+down on demand
+
+Serverless computing
+ Serverless functions are triggered by events, such as HTTP requests,
+database changes, or file uploads.
+ Serverless functions are stateless, meaning they don't retain information
+between executions
+ Serverless platforms offer automatic scaling
+
+ Serverless architecture aligns well with microservices principles
+
+Example Serverless computing services
+ Amazon Web Services (AWS Lambda), Microsoft Azure (Azure Functions),
+Google Cloud (Google Cloud Functions) and IBM Cloud® (IBM Cloud Code
+Engine)
+
+AWS Serverless Architecture – an example
+
+VM Migration
+
+VM Migration
+ Virtual machine (VM) migration is the process of moving a VM's operating
+system, applications, and data from one location to another. This can be
+done between physical hosts, data stores, or cloud computing
+environments.
+ VM migration can help move VMs to different geographic locations
+
+ VM migration can help enterprises transition their IT infrastructure to the
+cloud
+
+ VM migration is often automated using virtualization management tools
+
+Why VM Migration?
+ Resource optimization: VM migration can help balance workloads and
+optimize resource utilization
+ Downtime reduction: VM migration can help reduce downtime for
+maintenance and upgrades
+ Disaster recovery: VM migration can help improve disaster recovery
+
+ Cost savings: VM migration can help reduce hardware expenses and
+optimize resource utilization
+
+ Energy savings: VM migration can help save energy
+
+VM migration Process
+1. Planning and Preparation:
+ Assessment: Evaluate the VM's configuration, dependencies, and the
+target environment's compatibility.
+ Backup: Create backups or snapshots of the VM to ensure you have a
+recovery point in case something goes wrong.
+
+VM migration Process
+2. Choose Migration Type:
+ Hot/Live Migration: The VM continues to run during the migration. This
+is useful for minimizing downtime but can be complex and requires a
+well-configured environment.
+ Cold Migration: The VM is powered off during the migration. This is
+
+simpler but results in downtime.
+
+VM migration Process
+3. Migration Process:
+ Data Transfer: Copy the VM’s disk images and configurations to the
+target environment. This can be done over the network or using
+physical media.
+ Configuration: Adjust the VM’s settings and network configurations as
+
+needed for the new environment.
+ Testing: Verify that the VM operates correctly in the new environment
+
+before fully switching over.
+
+VM migration Process
+4. Cutover:
+ Switch Traffic: Direct traffic to the new VM instance if it was running in
+parallel.
+ Monitoring: Observe the VM’s performance and functionality in the new
+environment to ensure it’s operating as expected.
+5. Post-Migration:
+ Optimization: Adjust resources and configurations to better fit the new
+environment.
+ Documentation: Update records and documentation to reflect the
+changes.
+
+Hot Migration
+ A hot migration, also known as a live migration, is a process that moves a
+running virtual machine (VM) or application from one physical server to
+another without causing any downtime or disruption to its operation
+ Hot migrations risk data corruption and can't live-migrate VMs between
+
+two systems with different CPUs.
+
+Steps in Hot Migration
+1. Initiation
+Trigger Migration: The migration can be initiated manually by an
+administrator or automatically by the cloud management platform (like
+VMware vSphere, Microsoft Hyper-V, or KVM) based on predefined policies,
+such as load balancing or maintenance requirements.
+
+Pre-migration Check: The source and destination hosts are checked for
+compatibility in terms of CPU architecture, memory, network, and storage.
+
+Steps in Hot Migration
+2. Memory Pre-copy Phase
+Memory Snapshot: The memory state of the running VM is copied from the
+source host to the destination host while the VM continues running. The
+memory is copied in small chunks or pages.
+Dirty Pages Tracking: During the copy, the system keeps track of any memory
+pages that are modified (or "dirtied") by the VM during the migration. These
+dirty pages will need to be copied again in subsequent iterations.
+
+Steps in Hot Migration
+3. Iterative Memory Copy
+Repeat Pre-copy: The process of copying the dirty pages and tracking newly
+dirtied pages is repeated multiple times. With each iteration, the number of
+dirty pages decreases.
+Convergence: The goal is to reduce the number of dirty pages to the point
+where only a small amount of memory remains to be copied in the final step.
+
+Steps in Hot Migration
+4. Storage Synchronization (if needed)
+If the VM’s storage is on shared storage (like a network-attached storage or
+SAN), no data copying is needed.
+However, if storage is local to the physical host, the VM’s disk state also needs
+to be copied to the destination host.
+This can happen in parallel with memory copying or in advance.
+
+Steps in Hot Migration
+5. Stop and Copy Phase
+VM Pause: Once the number of remaining dirty pages is small enough (to
+meet a predefined threshold), the VM is briefly paused. During this brief pause,
+the final memory pages and the processor state (CPU registers, etc.) are
+transferred to the destination host.
+
+Migration Cutover: The VM resumes running on the destination host with its
+complete memory and processor state. This brief pause is typically short
+enough that users and services may not notice any significant downtime.
+
+Steps in Hot Migration
+6. Network Switchover
+MAC Address Migration: The VM’s network configuration, including its MAC
+address, is moved to the destination host. Networking protocols like ARP help
+reroute traffic to the new location.
+Switch Traffic: Network traffic to and from the VM is redirected to the new
+host, ensuring continuity of service.
+
+Steps in Hot Migration
+7. Post-migration Cleanup
+Free Resources: The source host’s resources (memory, CPU, etc.) are freed up
+once the migration is complete.
+Rebalance Load: The cloud or virtualization platform might rebalance the
+load on the infrastructure based on updated resource availability.
+Monitoring and Verification: Administrators monitor the VM on the
+destination host to ensure that it’s functioning as expected. Logs and
+performance metrics may be reviewed to confirm a successful migration.
+
+Steps in Hot Migration
+8. Completion
+Finalize Migration: The migration is officially marked as complete, and any
+remaining cleanup tasks (like removing references to the old host) are handled
+by the cloud or hypervisor management system.
+
+Key Considerations for Hot VM Migration:
+ Latency: Minimizing latency during memory and network switchover is critical to
+ensuring little to no downtime.
+ Resource Overhead: Live migration incurs CPU, memory, and network overhead
+on both the source and destination hosts.
+ Storage Access: If the VM uses local storage, it may significantly slow down the
+process. Using shared or network-attached storage simplifies the process.
+ Network Bandwidth: Sufficient network bandwidth is required to transfer large
+amounts of data, especially during the memory and storage copy phases.
+
+Cold VM Migration:
+ Cold VM migration refers to the process of moving a virtual machine (VM)
+from one physical host to another while the VM is powered off.
+ This results in downtime but simplifies the migration process, as there's no
+need to copy active memory or maintain ongoing network connections
+during the move.
+
+ Cold migration doesn’t require the same level of CPU, memory, or network
+resources as live migration
+
+ It’s best suited for scenarios where shutting down the VM is acceptable
+
+Steps in Cold VM Migration:
+1. Initiation and Preparation
+Initiate Migration: An administrator initiates the cold migration through the
+cloud management platform or hypervisor (e.g., VMware vSphere, Microsoft
+Hyper-V, or KVM).
+Pre-migration Check: The system checks the destination host for
+compatibility in terms of CPU, memory, storage, and network configurations.
+Power Off the VM: The virtual machine must be powered off to proceed with
+the migration.
+
+Steps in Cold VM Migration:
+2. Disk and Storage Transfer
+Shared Storage: If the VM uses shared storage (such as network-attached
+storage or SAN), there is no need to copy the disk image. The new host simply
+connects to the same storage.
+Local Storage: If the VM’s storage is local to the source host, the entire disk
+image must be transferred to the destination host. This can be a timeconsuming process, depending on the size of the VM’s data.
+
+Steps in Cold VM Migration:
+3. Configuration Transfer
+VM Configuration Files: The VM’s configuration files, including CPU, memory,
+network settings, and other metadata, are transferred to the destination host.
+Adjust Settings (if needed): In some cases, changes to the VM’s configuration
+may be necessary to ensure compatibility with the destination host. This can
+include adjusting resource allocation or network settings.
+
+Steps in Cold VM Migration:
+4. Network Configuration
+MAC Address Migration: The virtual machine’s MAC address and network
+configurations are reassigned to the destination host.
+IP Address and Routing: If the VM uses a static IP address, it may need to be
+manually reconfigured on the new host. Dynamic IPs (via DHCP) typically
+don’t require manual intervention.
+Reattach Network Interfaces: The VM’s virtual network interfaces (vNICs) are
+reattached to the appropriate virtual switches or networks on the destination
+host.
+
+Steps in Cold VM Migration:
+5. Power On the VM
+Start the VM: Once the VM has been successfully migrated and configured on
+the destination host, it can be powered on.
+Restart Applications: All services and applications running on the VM must be
+restarted and tested for proper operation.
+
+Steps in Cold VM Migration:
+6. Post-migration Cleanup
+Release Resources: The source host’s resources, such as CPU, memory, and
+storage, are freed up after the migration is complete.
+Update Documentation: Update any system documentation to reflect the
+new location of the VM.
+Monitor Performance: After the migration, monitor the VM on the new host
+to ensure it’s functioning correctly and to identify any performance issues.
+
+Module 4
+Cloud Provisioning
+
+Module 5
+
+Cloud Provisioning
+ Provisioning in cloud computing involves allocating and configuring IT
+
+resources to meet the dynamic needs of an organization.
+ It ensures seamless access to necessary resources and configures
+
+components like operating systems, middleware, and applications.
+ It involves configuring and deploying virtual machines, storage,
+networking, and other services to meet specific needs.
+ Security measures such as firewalls, threat detection, and encryption are
+also integral to cloud provisioning.
+22/09/24
+
+2
+
+Module 5
+
+Cloud Provisioning
+
+3
+
+Module 5
+
+Cloud Provisioning types
+1. User Self-Provisioning
+User self-provisioning, also known as cloud self-service, empowers customers to
+manage their cloud resources directly through a provider’s platform.
+Features include:
+Direct Access: Users can log into a web portal, select the resources they need
+(such as virtual machines, storage, and software), and deploy them immediately.
+Autonomy and Agility: This model allows businesses to quickly adapt to
+changing needs without waiting for the provider’s intervention, enhancing
+operational agility.
+Simple Subscription Process: Setting up an account and subscribing to
+services is straightforward, making it accessible for businesses of all sizes.
+22/09/24
+
+4
+
+Module 5
+
+Cloud Provisioning types
+1. User Self-Provisioning
+Small to medium-sized businesses, individual developers, and teams need fast,
+self-service access to cloud resources. Such solutions allow users to easily
+manage their subscriptions and resources, offering a high degree of control
+and flexibility.
+
+22/09/24
+
+5
+
+Module 5
+
+Cloud Provisioning types
+2. Advanced Provisioning
+Advanced provisioning is ideal for businesses that need stable, reliable,
+and high-performance cloud resources. This method involves:
+Detailed Contracts: Agreements clearly define the responsibilities of
+both the provider and the client, including the specific resources allocated
+and service level agreements (SLAs).
+Fixed Pricing Structures: Clients typically pay a fixed monthly or annual
+fee, making budgeting more predictable.
+Resource Guarantees: Providers allocate specific amounts of storage,
+CPU, RAM, and GPU as agreed upon in the contract.
+22/09/24
+
+6
+
+Module 5
+
+Cloud Provisioning types
+2. Advanced Provisioning
+Businesses with consistent workloads and resource requirements
+benefit most from this model.
+Examples include financial institutions, healthcare organizations, and
+large enterprises with steady operational demands.
+
+22/09/24
+
+7
+
+Module 5
+
+Cloud Provisioning types
+3. Dynamic Provisioning
+Dynamic provisioning, or on-demand provisioning, is the most flexible and
+scalable cloud computing model. Key features include:
+•Automatic Resource Allocation: Resources such as processing power, storage,
+and network bandwidth are allocated dynamically based on current needs,
+reducing manual intervention.
+•Cloud Automation: Automation tools streamline the provisioning process,
+ensuring resources are available instantly when needed. This includes
+autoscaling, which adjusts resource allocation in real time based on usage
+patterns.
+•Pay-Per-Use Pricing: Clients are billed based on the resources they consume,
+making it cost-effective for businesses with variable workloads.
+22/09/24
+
+8
+
+Module 5
+
+Cloud Provisioning types
+3. Dynamic Provisioning
+Startups, seasonal businesses, and organizations with fluctuating
+resource needs benefit from dynamic provisioning. It supports
+rapid scaling up or down, ensuring cost efficiency and flexibility.
+
+22/09/24
+
+9
+
+Benefits
+Some benefits of provisioning in cloud computing
+include:
+1. increased speed of project delivery,
+2. enhanced scalability,
+3. cost savings, and
+4. self-healing potential.
+
+Challenges
+• Resource Over-Provisioning or Under-Provisioning
+• Complex management and monitoring - Many enterprises also deploy
+workloads on more than one cloud platform
+• Resource and service dependencies
+• Policy enforcement
+-requires strict rules to ensure they don't provision resources they shouldn't
+-Organizations set up rules that govern who can provision which types of
+resources, for what duration and with what budgetary controls
+• Cost controls.
+Beyond provisioning policies, automated monitoring and alerts about usage
+and pricing thresholds are essential
+
+Challenges
+• Vendor lock-in.
+Syncing apps and data between different cloud service providers can be
+challenging
+Migrating provisioned resources across providers is often difficult.
+• Compliance and legal issues
+Organizations must confirm that the cloud service provider complies with all
+relevant laws and industry standards.
+Misconfiguration (e.g., open storage buckets) can lead to breaches.
+
+Cloud Provisioning Tools
+1. AWS CloudFormation
+2. Google Cloud Deployment Manager
+3. IBM Cloud Orchestrator
+4. Microsoft Azure Resource Manager
+
+Managing Private Cloud
+The factors needs to consider when managing a private cloud:
+1. Architecture and design
+A well-planned architecture can help reduce costs, improve agility, and enhance
+the user experience. When planning, consider factors like scalability, reliability,
+security, compliance, and interoperability
+2. Tools and frameworks
+Select the right platforms, tools, and frameworks for the cloud
+infrastructure. Open-source tools like Kubernetes and Ansible can help improve
+agility and maintainability.
+
+Managing Private Cloud
+The factors needs to consider when managing a private cloud:
+3. Choose the correct Private cloud models
+IaaS or PaaS
+4. Security
+Implement robust security measures to protect sensitive data,
+applications, and infrastructure.
+
+Managing Private Cloud
+The factors needs to consider when managing a private cloud:
+5. Managed private cloud
+A third party can manage the entire private cloud, including the software, network,
+and operations. They may also offer other services, such as identity management,
+storage, or backups and disaster recovery.
+6. Hybrid cloud
+A private cloud can be combined with a public cloud to create a hybrid
+cloud. This allows a business to take advantage of cloud bursting to free up more
+space.
+
+Managing Private Cloud
+The factors needs to consider when managing a private cloud:
+7. Scalability
+Whether the cloud platform can scale up as your business grows, allowing you to
+add more storage, users, and features.
+8. Cloud migration
+How you will migrate your data to the cloud, and whether the process will be
+smooth and won't compromise your data
+
+Managing Private Cloud
+The factors needs to consider when managing a private cloud:
+9. Incident response and monitoring:
+Consider how your cloud provider handles incidents and monitors your system
+
+10. Cost
+Compare the costs of different providers to find one that offers the best value. Look
+for transparent pricing with no hidden fees.
+11. Vendor reputation and reliability
+Consider the reputation and reliability of the cloud provider
+
+OpenStack
+
+ OpenStack is a collection of open-source software modules
+and tools that provide organizations with a framework to
+
+create and manage both public cloud and private cloud
+infrastructure.
+
+ It is used to build and manage public and private clouds. It
+provides Infrastructure as a Service (IaaS), meaning it allows
+organizations to provision and manage compute, storage, and
+networking resources through a dashboard or APIs.
+
+ The resources, include bare-metal hardware, virtual
+machines (VMs) and containers, are managed through
+application programming interfaces (APIs), as well as an
+OpenStack dashboard.
+ Other OpenStack components provide orchestration, fault
+management and services intended to support reliable,
+high availability operations.
+
+ The main purpose of OpenStack is to create and deploy a cloud
+computing environment.
+ An organization typically creates a cloud computing environment by
+building off its existing virtualized infrastructure, using a well-established
+hypervisor, such as Microsoft Hyper-V, VMware vSphere or Kernel-based
+Virtual Machine.
+ However, cloud computing offers more than just virtualization; a public or
+private cloud provides extensive provisioning, lifecycle automation, user
+
+self-service, cost reporting and billing, orchestration and other features.
+
+ Installing OpenStack software on top of a virtualized environment
+forms a cloud operating system (OS).
+
+ An organization can use that to organize, provision and manage
+large pools of heterogeneous compute, storage and network
+resources.
+
+ Whereas an IT administrator typically provisions and manages
+resources in a more traditional virtualized environment, OpenStack
+lets individual users provision resources through management
+dashboards and an API.
+
+ OpenStack isn't a cloud application in the traditional sense, but
+rather a platform composed of several dozen separate components
+
+called projects, which interoperate with each other through APIs.
+ Each component is complementary, but not all components are
+required to create a basic cloud.
+ Organizations can install only the selected components that build
+the features and functionality in a desired cloud environment.
+
+ OpenStack also relies on the following two additional foundation
+technologies:
+
+ A base OS. This includes an OS such as Linux that handles the
+commands and data exchanged from OpenStack.
+ A virtualization platform. The virtualization engine manages the
+virtualized hardware resources that are abstracted from hardware
+and
+
+used
+
+by
+
+OpenStack
+
+projects.
+
+Common
+
+virtualization software include VMware and Citrix.
+
+examples
+
+of
+
+ Once
+
+the
+
+components
+
+OS,
+
+virtualization
+
+are
+
+deployed
+
+platform
+
+and
+
+and
+
+configured
+
+OpenStack
+properly,
+
+IT
+
+administrators can provision and manage the resource
+instances that apps require.
+
+ Actions and requests made through a dashboard produce a
+series of API calls, which are authenticated through a
+security service and delivered to the destination component,
+which executes the associated tasks.
+
+ The OpenStack cloud platform is a combination of
+software components.
+ These
+
+components
+
+contributions
+
+from
+
+are
+
+shaped
+
+the
+
+developer
+
+by
+
+open-source
+
+community,
+
+and
+
+OpenStack adopters can choose to deploy some or all of
+these components as business needs dictate.
+
+ OpenStack is based on a modular architecture.
+ There are six primary OpenStack components that handle compute,
+
+network and storage functions for on-demand VM provisioning.
+ A bunch of other components enable additional features, such as
+dashboarding, bare metal provisioning, containers, secrets management
+and telemetry.
+ To handle this complexity, organizations often use OpenStack Charms for
+
+fully automated OpenStack installation and post-deployment operations.
+
+ Nova. This service manages compute resources and provides VM
+instances.
+
+ Glance. This service handles the retrieval and management of VM
+images.
+ Neutron. This project provides networking services, such as network
+administration and IP address management for VM network machines.
+ Cinder. This service manages block storage devices and lets users
+attach and detach volumes from VMs.
+
+ Swift. This software provides object storage for scalable and distributed
+storage needs, which is suitable for storing large volumes of
+
+unstructured data.
+ Keystone. This component provides identification and authentication
+for OpenStack users and services.
+ Placement. This OpenStack service lets organizations efficiently
+manage resources and allocate cloud resources by providing services
+
+with an HTTP API for tracking resource inventories and usages.
+
+ Horizon. This service provides a web-based dashboard for users and admins to
+manage and monitor their OpenStack resources.
+ Trove. This service facilitates the provisioning and management of databases for
+users by controlling database instances in an OpenStack environment.
+ Ceilometer. This component is responsible for the billing and metering of the
+rendered services. It's also used to generate alarms when a certain threshold is
+
+exceeded.
+ Heat. This service provides cloud resource autoscaling in conjunction with ondemand service provisioning. It functions in tandem with Ceilometer.
+ Puppet is a tool that helps automate OpenStack cloud deployments and is based on the concept
+of infrastructure-as-code
+
+ Affordable. OpenStack is available freely as open-source software released under the Apache 2.0
+license.
+ Reliable. With almost a decade of development and use, OpenStack provides a comprehensive, proven,
+
+production-ready and modular platform upon which an enterprise can build and operate a private or
+public cloud. Its rich set of capabilities includes scalable storage, good performance and high data
+security, and it's broadly accepted across industries.
+ Vendor-neutral. Because OpenStack is open source, some organizations consider it a way to avoid
+
+vendor lock-in with an overall platform, as well as its individual component functions.
+ Scalable. Based on demand, OpenStack lets users easily scale their infrastructure resources up or
+down.
+ Secure. With OpenStack, organizations can get more control over their cloud environment, including
+
+access privileges, security measures and security rules. This is useful for regulatory compliance and
+data protection.
+
+ Complexity. Because of its size and scope, OpenStack requires an IT staff with significant knowledge to
+deploy the platform and make it work. In some cases, an organization might require additional staff or
+a consulting firm to deploy OpenStack, which adds time and cost.
+ Lack of support. As open source software, OpenStack isn't owned or directed by any one vendor or
+team. This can make it difficult to obtain support for the technology beyond the open source
+community.
+ Upgrading challenges. Upgrading to new versions of OpenStack can be complex and time-consuming,
+
+especially if admins want to avoid disruptions and data loss.
+ Lack of consistency. The OpenStack component suite is always in flux as new components are added
+and others are deprecated.
+ Performance issues. Due to its resource-intensive nature, OpenStack can cause performance concerns
+
+in large deployments. Additional hardware and resources might be required to ensure peak
+performance.
+
+ OpenStack provided more facility and option for installation, OpenStack as
+per user hardware availability.
+
+ OpenStack will be installed to single system and to form clusters.
+ It is possible to implement multi nodes installation architecture, in which
+minimum three nodes will be required.
+ One node act as Controller Node,
+ Second node act as Network Node and
+
+ rest nodes work as Compute and other Server
+
+Step 1 — User Request
+ User → Horizon / API → Controller Node
+Step 2 — Authentication
+ Keystone verifies user.
+Step 3 — Scheduling
+
+ Nova decides which Compute Node to use.
+Step 4 — Networking Setup
+ Neutron configures network via Network Node.
+
+Step 5 — VM Launch
+ Compute Node creates VM using KVM.
+
+Step 1: Configure the Keystone (Identity Service)
+ Keystone is a one of major project in the OpenStack software stack.
+
+ Keystone provides - Identify, Token, Credential, Catalog and Policy related to
+OpenStack.
+ Keystone performs user management and service catalog.
+ User management consists user's permission and tracking while service
+catalog consists availability of services with their API endpoints.
+
+ All the installation done at Controller Nodes (10.208.X.X):
+
+ After restart add the admin and demo user and also add the various service
+and their endpoint URL.
+
+Step 2: Configure the Glance (Image Service)
+ Glance service enables the OpenStack user to access, retrieve and store the
+
+images and snapshot.
+ The default location storage of images and snapshot at controller nodes is
+/var/lib/glance/images/.
+
+ Basically, this service is installed and run at controller nodes.
+ Glance run two services one is, glance-api to accept the image API requests
+for image discovery, retrieval, and storage and other one is, glance-registry to
+stores, processes, and retrieves meta-data about images.
+
+ Create glance database user
+
+Step 3: Configure Nova services
+ Nova service is a core service, or we can say its heart of the OpenStack.
+
+ Nova is a main part of project from the starting of the OpenStack software
+stack.
+ At starting of the OpenStack software stack, Nova service consist and do
+many task like networking, virtualization etc., but as OpenStack grows many
+services have been kept out as a separate project, but even today single node
+
+or two nodes installation nova service from many tasks.
+
+Step 4: Add a networking service(Neutron Service)
+ Networking is a major component and play important role in the success of
+
+any cloud.
+ OpenStack provide many option and variance from various vendors and
+compatible with OpenStack software stacks.
+ We have used the neutron with ml2 plunge-in.
+
+Step 4.2: Configuration at Network Node(10.208.X.X)
+ Before start any installation process on network nodes one thing will be keep
+
+in mind, that network node has 3 NIC cards and one card act external,
+second act management and third one act as instances tunnel as shown in
+figure 3.
+
+ Step 5: Add the dashboard at Controller Node(10.208.X.X)
+ Although OpenStack based cloud is manage by command line but OpenStack also
+
+provides a beautiful GUI dashboard and project name as Horizon. Horizon enable
+the user to deploy image, configure the virtual network and other thing.
+ Step 6: Launch an instance
+
+ All the major setup process has been over in the above steps, now its time to launch
+an instance.
+ Before launch an instance we need upload image, create virtual network etc all
+these steps require time only for first time, later it a simple launch of instances.
+
+All in one machine
+Prerequisites Linux & Network
+ Ensure the availability of Linux on your machine.
+ Determine the network configuration on the interface used to integrate your
+OpenStack cloud with your existing network.
+Add a user to install DevStack
+useradd -s /bin/bash -d /opt/stack -m stack
+User need to have sudo privileges
+apt-get install sudo -y || yum install -y sudo
+echo "stack ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers
+
+Download the latest version of the DevStack
+sudo apt-get install git -y || sudo yum install -y git git clone
+https://git.openstack.org/openstack-dev/devstack cd devstack
+Run DevStack
+ Now to configure stack.sh. DevStack includes a sample in devstack/samples/local.conf.
+Create local.conf as shown below to do the following:
+ Set FLOATING_RANGE to a range not used on the local network, i.e. 192.168.1.224/27.
+This configures IP addresses ending in 225-254 to be used as floating IPs.
+ Set FIXED_RANGE and FIXED_NETWORK_SIZE to configure the internal address space
+used by the instances.
+
+ Set FLAT_INTERFACE to the Ethernet interface that connects the host to your local
+network. This is the interface that should be configured with the static IP address
+mentioned above.
+ Set
+
+the
+
+administrative
+
+password.
+
+This
+
+password
+
+is
+
+used
+
+for
+
+the admin and demo accounts set up as OpenStack users.
+ Set the MySQL administrative password. The default here is a random hex string
+which is inconvenient if you need to look at the database directly for anything.
+ Set the RabbitMQ password.
+ Set the service password. This is used by the OpenStack services (Nova, Glance, etc)
+to authenticate with Keystone.
+
+Run DevStack:
+./stack.sh
+
+Using OpenStack
+ At this point, you should be able to access the dashboard from other
+computers on the local network.
+ In this example that would be http://192.168.1.201/ for the dashboard.
+Launch VMs and if you give them floating IPs and security group access
+
+those VMs will be accessible from other machines on your network.
+Reference: https://docs.openstack.org/devstack/pike/guides/single-machine.html
+
+Lecture 5
+
+ In Google Cloud Platform (GCP), a Private Cloud generally refers
+to creating an isolated, secure environment within GCP’s public
+
+infrastructure that behaves like a private data center.
+ While GCP itself is a public cloud provider, it offers multiple
+
+services and configurations that let you set up private cloud–like
+deployments.
+
+1. Private Cloud with VPC (Virtual Private Cloud)
+A Virtual Private Cloud is a logically isolated network within a public cloud
+
+ With a VPC, you control:
+ IP address ranges
+ Subnets
+ Routing tables
+ Firewalls
+
+ Peering / VPN connections to on-premise
+
+1. Private Cloud with VPC (Virtual Private Cloud)
+ GCP provides VPC Networks that are global, scalable, and private.
+
+ It is logically isolated, giving you a private cloud-like environment.
+ Create subnets, firewalls, and routes to control traffic.
+ Supports private IPs, VPC peering, and Shared VPC for multi-project setups.
+Benefits: Security, Flexibility, Scalability, Cost-efficient compared to building
+a full on-premise private cloud
+
+2. Dedicated Interconnect / VPN
+When your workloads in a VPC need to connect with on-premises data center, GCP provides
+
+two main choices:
+a. Cloud VPN
+Cloud VPN in Google Cloud Platform (GCP) is a service that allows you to securely connect
+your on-premises network to your Google VPC network over an IPsec VPN tunnel. It encrypts
+traffic as it traverses the public internet, ensuring confidentiality and integrity.
+ Types:
+ Classic VPN – older, basic, 1.5–3 Gbps per tunnel.
+ HA VPN – high availability, SLA-backed, up to 99.99% uptime.
+
+2. Dedicated Interconnect / VPN
+b. Dedicated Interconnect
+
+ A physical, private fiber connection between your on-premises network and
+Google’s edge.
+ You get a dedicated port (10 Gbps or 100 Gbps) in a supported colocation
+facility.
+ Not over the internet — low latency, high bandwidth, highly reliable.
+
+ It is suitable for enterprise workloads but costly compared to VPN
+
+3. Google Distributed Cloud (GDC)
+Google Distributed Cloud extends Google Cloud services outside Google’s own
+
+data centers.
+This means you can run Google Cloud services anywhere:
+ In your on-premises data center
+ At the network/telecom edge
+ At retail stores, factories, or branch offices
+ Even in air-gapped or highly regulated environments
+
+3. Google Distributed Cloud (GDC) – Why?
+Normally, Google Cloud runs only in Google’s global regions. But organizations
+
+often need cloud closer to them because of:
+ Low latency (e.g., self-driving cars, 5G)
+ Data residency & compliance (laws require data to stay in-country)
+ Disconnected environments (ships, mines, military bases)
+ On-premise legacy integration (connect cloud apps with old systems)
+
+3. Google Distributed Cloud (GDC) – Two Options
+a. Google Distributed Cloud Edge
+
+ Runs on Google-managed hardware (rack or servers delivered to your site).
+ Google operates/updates the infrastructure, you just run your apps.
+ Best for: telecom, retail stores, smart factories, AI/ML at the edge.
+ Examples:
+ Telecoms use it for 5G core and RAN functions.
+ A factory runs AI-powered defect detection right next to cameras.
+
+3. Google Distributed Cloud (GDC) – Two Options
+b. Google Distributed Cloud Hosted
+
+ Runs on your own hardware (servers in your data center, bare metal, or VMware).
+ Google Cloud services run locally but are not dependent on Google’s public cloud.
+ Best for: government, military, financial institutions, highly regulated industries.
+ Examples:
+A
+
+defense
+
+organization
+
+runs
+
+workloads
+
+in
+
+a
+
+completely
+
+disconnected
+
+environment.
+ A bank keeps sensitive workloads on-premise but still uses Google Cloud APIs.
+
+4. VMware Engine on GCP
+ Google Cloud VMware Engine (GCVE) is a managed VMware environment
+
+that runs natively on Google Cloud infrastructure.
+ You can migrate or extend your existing VMware workloads (vSphere,
+vCenter, vSAN, NSX-T, HCX) into GCP without refactoring.
+ Basically: You get a private VMware-based cloud inside GCP, fully
+compatible with your on-premise VMware setup.
+
+4. VMware Engine on GCP
+ Runs on dedicated, bare-metal Google Cloud infrastructure.
+ Provides a VMware SDDC (Software Defined Data Center) with:
+ vSphere → compute virtualization (VMs)
+ vSAN → storage virtualization
+ NSX-T → network & security virtualization
+ HCX → workload migration (live or bulk migration)
+ Fully integrated with GCP VPC, so you can connect it to:
+ Cloud Interconnect / VPN
+ Google Cloud services (BigQuery, AI/ML, Cloud SQL, etc.)
+
+1. Create a VPC Network
+ Go to the VPC Networks page in the GCP console.
+ Click "Create VPC Network."
+ Provide a name and description for your VPC network.
+ Choose the region and subnet configuration.
+ Set up firewall rules to control network traffic.
+ Default Allow: Allow all internal traffic within the VPC network.
+ Ingress rules: Specify rules to allow incoming traffic from external networks,
+such as SSH for remote access or HTTP for web servers.
+
+ Egress rules: Specify rules to allow outgoing traffic from your VPC network,
+such as outbound internet access or connections to other GCP resources.
+
+2. Create VM Instances
+ Go to the VM Instances page in the GCP console.
+ Click "Create Instance."
+ Provide a name and description for your VM instance.
+ Choose the machine type, zone, and boot disk.
+ Configure network interfaces and assign them to your VPC network.
+ Set up boot disk and network configuration.
+ Boot disk: Choose a boot disk image (e.g., Ubuntu, CentOS) or create a
+custom image.
+
+ Network configuration: Specify the network interface, IP address, and other
+network settings.
+
+3. Configure Firewall Rules (Detailed)
+ Create firewall rules to allow necessary traffic in and out of your VPC network.
+
+ Specify source and destination IP ranges, protocols, ports, and actions.
+ Example rules:
+ SSH access: Allow inbound TCP traffic on port 22 from specific IP addresses.
+ HTTP/HTTPS access: Allow inbound TCP traffic on ports 80 and 443 from the
+internet.
+ Database access: Allow inbound TCP traffic on specific ports (e.g., 3306 for
+MySQL) from specific IP addresses.
+
+4. Set Up Cloud Storage, Cloud SQL, and Cloud DNS
+ Create Cloud Storage buckets to store your data.
+
+ Set up Cloud SQL instances for your databases.
+ Choose a database engine (e.g., MySQL, PostgreSQL) and instance type.
+ Configure database settings and user permissions.
+ Configure Cloud DNS zones for your domain names.
+ Create DNS zones for your domain names and add DNS records.
+
+5. Set Up Cloud Load Balancing (Optional)
+ Create a load balancer to distribute traffic across multiple VM instances.
+
+ Choose a load balancer type (e.g., HTTP(S), TCP) and configuration.
+ Configure health checks to monitor the health of your VM instances.
+
+6. Configure Cloud Identity and Access Management (IAM)
+ Create IAM roles and assign them to users or groups.
+
+ Grant or deny permissions to specific resources based on roles.
+ Implement strong authentication and authorization practices.
+7. Connect to Your Private Cloud
+ Use SSH or other methods to connect to your VM instances and manage
+your resources within the private cloud.
+
+
